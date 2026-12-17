@@ -4,11 +4,11 @@
 default_stages: [pre-commit]
 repos:
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: 331f33fa4dfbcbca7c3da3620c137fde0faab273 # frozen: v3.9.10
+    rev: 95bfc3e4fe1aaeb838617a6f0c949684b2b84e91 # frozen: v3.10.3
     hooks:
       - id: prettier
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: 2834ec6639549dd6796205c8f011dedcd587288b # frozen: v2.4.0
+    rev: 43728187883193f21b390f1d150b9e4c032f167a # frozen: v2.5.0
     hooks:
       - id: mypy
         # Check the package as a whole (per pyproject `files`), not file by file,
@@ -18,7 +18,7 @@ repos:
   # Ruff's linter covers the pyflakes (F) rules and more, complementing mypy by reporting unused imports and names,
   # which mypy --strict does not. The formatter keeps Python style consistent (prettier does not touch .py).
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: f368fb366ff7f2f808dd324b83a6d32267799e19 # frozen: v0.17.2
+    rev: 580f4ecf88124e8226fb96231fe92f115d14b339 # frozen: v0.17.8
     hooks:
       - id: ruff-check
         args: [--fix]
